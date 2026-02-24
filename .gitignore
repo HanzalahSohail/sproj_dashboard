@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+# Django / local
+plant_backend/venv/
+plant_backend/media/
+plant_backend/db.sqlite3
+
+# Node
+plant_phenotyping/node_modules/
+plant_phenotyping/build/
+plant_phenotyping/.env
+
+# Third party repos (optional)
+plant_backend/third_party/GroundingDINO/
+plant_backend/third_party/fastsam/
+
+# Zip artifacts
+*.zip
